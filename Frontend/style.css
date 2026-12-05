@@ -1,0 +1,185 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f5fa;
+    color: #333;
+}
+
+header {
+    background: #263b70;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+.container {
+    width: 95%;
+    margin: 30px auto;
+}
+
+.form-container,
+.table-container {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #263b70;
+    margin-bottom: 20px;
+}
+
+#jobForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input,
+select {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 100%;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #263b70;
+}
+
+button {
+    padding: 11px 18px;
+    background: #263b70;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #172950;
+}
+
+#submitBtn {
+    background: #16834a;
+}
+
+#submitBtn:hover {
+    background: #10683a;
+}
+
+.cancel-btn {
+    background: #777;
+}
+
+.cancel-btn:hover {
+    background: #555;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    max-width: 500px;
+}
+
+.search-box input {
+    flex: 1;
+}
+
+.view-btn {
+    background: #16834a;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1100px;
+}
+
+th,
+td {
+    padding: 13px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-size: 13px;
+}
+
+th {
+    background: #263b70;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f5f7fb;
+}
+
+.edit-btn {
+    background: #e69a16;
+    margin: 3px;
+}
+
+.delete-btn {
+    background: #d93636;
+    margin: 3px;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.status-Pending {
+    color: #d18a00;
+}
+
+.status-Selected {
+    color: #16834a;
+}
+
+.status-Rejected {
+    color: #d93636;
+}
+
+@media (max-width: 700px) {
+    #jobForm {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}
